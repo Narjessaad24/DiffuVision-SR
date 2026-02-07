@@ -20,10 +20,11 @@ We will use SinSR as the base model (from [GitHub repository](https://github.com
 
 ## Original Work
 
-This project is a reimplementation of SinSR.
+This project reimplements the **SinSR** model for single-step image super-resolution.  
 
-- **Original Paper:** [SinSR: Single-Step Diffusion-based Super-Resolution](https://arxiv.org/pdf/2311.14760)  
-- **Original Repository:** [SinSR GitHub Repository](https://github.com/wyf0912/SinSR?tab=readme-ov-file)
+**Original Authors:** Xi Chen, Lianghua Huang, Yu Liu, Yujun Shen, Deli Zhao, and Hengshuang Zhao  
 
+- **Paper:** [SinSR: Single-Step Diffusion-based Super-Resolution](https://arxiv.org/pdf/2311.14760)  
+- **Repository:** [SinSR GitHub Repository](https://github.com/wyf0912/SinSR?tab=readme-ov-file)
 
 
